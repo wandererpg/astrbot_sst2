@@ -1,0 +1,22 @@
+{
+  "knowledge_grounding": {
+    "description": "聊天涉及《杀戮尖塔 2》卡牌、怪物、机制或选牌时自动启用本地知识库核对",
+    "type": "bool",
+    "default": true
+  },
+  "context_wordplay": {
+    "description": "日常聊天识别合适语境并给出可选的牌名/主播梗接茬灵感",
+    "type": "bool",
+    "default": true
+  },
+  "cooldown_seconds": {
+    "description": "每个会话的自动接梗提示间隔（秒，0 为关闭间隔）",
+    "type": "int",
+    "default": 120
+  },
+  "public_search": {
+    "description": "允许按用户明确查询的短梗名搜索公开来源",
+    "type": "bool",
+    "default": true
+  }
+}

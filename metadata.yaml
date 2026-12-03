@@ -1,0 +1,6 @@
+name: astrbot_plugin_sts2
+display_name: 杀戮尖塔 2 知识库与黑话接梗
+desc: 一体化《杀戮尖塔 2》AstrBot 插件：内置 v0.114.0 测试版 1,850 条游戏资料与公开卡评检索，收录 94 条社区公式句、主播梗/口癖与日常牌名接梗。
+version: v1.0.0
+author: wandererpg
+repo: https://github.com/wandererpg/astrbot_sst2
